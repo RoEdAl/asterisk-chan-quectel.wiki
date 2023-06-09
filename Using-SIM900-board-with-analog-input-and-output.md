@@ -102,4 +102,5 @@ alsadev=hw:0            ; sound card, default is hw:0
 * [How to use SIM900 Arduino GPRS/GSM shield with Raspberry Pi](https://hmenn.github.io/pages/SIM900_RPi3.html),
 * [StackOverflow - Sim 900 GPRS shield pinout](https://stackoverflow.com/questions/42549537/sim-900-gprs-shield-pinout),
 * [SeedStudio - GPRS Shield V1.0](https://wiki.seeedstudio.com/GPRS_Shield_v1.0/),
-* [Documentation](https://simcom.ee/documents/?dir=SIM900).
+* [SIM900 documentation](https://simcom.ee/documents/?dir=SIM900).
+
