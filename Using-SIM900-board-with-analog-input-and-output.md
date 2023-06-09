@@ -17,6 +17,8 @@ Any cheap USB sound card should be fine.
 
     Sound card must handle 48kHz/16bit recording/playback natively (full duplex).
     Special wiring is required (see below).
+    
+    ![Cheap USB Soundcard](img/cheap-usb-soundcard.webp)
 
 * Optional *USB to TTL* adapter.
 
