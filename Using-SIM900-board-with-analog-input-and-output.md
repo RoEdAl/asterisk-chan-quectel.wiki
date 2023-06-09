@@ -1,0 +1,96 @@
+# Using `asterisk-chan-quectel` with **SIM900** board with analog input/output.
+
+The basic idea is just using sound card in order to capture/playback audio from/to SIM900 board.
+
+Additional sound card is required with microphone (or line) input and headphone (or line) output.
+Any cheap USB sound card should be fine.
+
+## Hardware.
+
+### Required hardware.
+
+* SIM900 board with analog headphone output and microphone input.
+
+    ![My SIM900 GSM Board](img/sim900-board.webp)
+
+* USB sound card with microphone input and headphone output.
+
+    Sound card must handle 48kHz/16bit recording/playback natively (full duplex).
+    Special wiring is required (see below).
+
+* Optional *USB to TTL* adapter.
+
+    For SBCs such as *Raspberry Pi* you can use internal serial port but pay attention to used voltage logic.
+    Many SIM900 boards have 5V TTL logic and many SBCs (such as *Raspberry Pi*) have 3V3 TTL logic
+    so *logic level shifter* may be required!
+
+    ![My USB to TTL adapter](img/usb-2-ttl-adapter.webp)
+
+### Connecting
+
+![Connecting GSM board](img/gsm-board-connection.svg)
+
+In order to connect GSM board headphone output with sound card microphone input **you need special cable**.
+This should be 3.5mm TRS Jack plug to 3.5mm TRS Jack plug **without ring conductor** (only tip and sleeve).
+
+![Special 3.5mm TRS Jack cable](img/jack-2-jack.svg)
+
+## Adjusting volume and gain levels.
+
+### SIM900 board.
+
+Starting point:
+
+* set headphone volume level to 100 (maximum value),
+* set microphone gain level to 0 (minimum value).
+
+Use AT command to adjust headphone volume level and microphone gain level:
+
+* `AT+CLVL` - Loud Speaker Volume Level,
+* `AT+CMIC` - Microphone Gain Level.
+
+It is also a good idea to turn off echo cancellation with `AT+ECHO` command.
+
+Example:
+
+```
+AT+CLVL=100
+AT+CMIC=0,0
+AT+ECHO=0,0,0,0
+```
+
+### Sound card.
+
+Starting point:
+
+* set main output to 0dB,
+* set microphone gain to 0dB,
+* turn off AGC (Auto Gain Control),
+* turn off microphone monitoring if available.
+
+![alsamixer](img/alsamixer.webp)
+
+Example:
+
+```.bash
+#!/bin/sh
+
+{
+    echo 'sset Speaker 0dB unmute'
+    echo 'sset Mic playback 0dB mute'
+    echo 'sset Mic capture 0dB unmute cap'
+    echo "sset 'Auto Gain Control' mute"
+} | amixer -D hw:0 -s
+
+```
+
+Control names for your card may be different.
+
+## Configuration.
+
+```
+[simcom0]
+data=/dev/ttyUSB0       ; TTL <--> USB
+uac=ext                 ; use external sound card
+alsadev=hw:0            ; sound card, default is hw:0
+```

@@ -38,4 +38,4 @@ uac=ext
 alsadev=hw:0
 ```
 
-More details [here](sim900).
+More details [here](Using-SIM900-board-with-analog-input-and-output).
