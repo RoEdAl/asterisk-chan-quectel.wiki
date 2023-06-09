@@ -1,4 +1,4 @@
-# Using `asterisk-chan-quectel` with **SIM900** board with analog input/output.
+# Using `chan_quectel` with **SIM900** board with analog input/output.
 
 The basic idea is just using sound card in order to capture/playback audio from/to SIM900 board.
 
@@ -33,9 +33,12 @@ Any cheap USB sound card should be fine.
 ![Connecting GSM board](img/gsm-board-connection.svg)
 
 In order to connect GSM board headphone output with sound card microphone input **you need special cable**.
-This should be 3.5mm TRS Jack plug to 3.5mm TRS Jack plug **without ring conductor** (only tip and sleeve).
+This should be 3.5mm TRS Jack plug ⟷ 3.5mm TRS Jack plug **without ring conductor** (only tip and sleeve).
 
 ![Special 3.5mm TRS Jack cable](img/jack-2-jack.svg)
+
+On the other hand in order to connect soundcard headphone output with GSM board microphone input you can use
+ordinary 3.5mm TRS male Jack ⟷ 3.5 TRS male Jack cable!
 
 ## Adjusting volume and gain levels.
 
