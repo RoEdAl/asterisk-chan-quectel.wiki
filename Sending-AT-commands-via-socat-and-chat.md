@@ -22,7 +22,7 @@ In order to send AT commands via `socat` and `chat` (usually from `ppp-chat` pac
     #!/bin/sh
     
     socat -d \
-        file:/dev/ttyUSB0,b115200,csize=3,cstopb=0,crtscts=0,clocal=1,cfmakeraw,nonblock,crlf \
+        file:/dev/ttyUSB0,b115200,csize=3,cstopb=0,crtscts=0,clocal=1,cfmakeraw,nonblock,crnl \
         exec:'/usr/sbin/chat -v -s -f sim900-init.chat',pty
     ```
     
@@ -33,36 +33,36 @@ In order to send AT commands via `socat` and `chat` (usually from `ppp-chat` pac
     ./sim900-init.sh
     ```
     
-    Output:
+    Output (echo is on):
     
     ```
     send (AT^M)
     expect (OK)
-    
+    AT
     OK
      -- got it
-    
+
     send (AT+CLVL=100^M)
     expect (OK)
     
-    
+    AT+CLVL=100
     OK
      -- got it
     
     send (AT+CMIC=0,0^M)
     expect (OK)
     
-    
+    AT+CMIC=0,0
     OK
      -- got it
     
     send (AT+ECHO=0,0,0,0^M)
     expect (OK)
     
-    
+    AT+ECHO=0,0,0,0
     OK
      -- got it
-     
+
     ```
 
 ## Manual pages.
