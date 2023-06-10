@@ -1,0 +1,72 @@
+# Sending AT commands via socat and chat
+
+In order to send AT commands via `socat` and `chat` (usually from `ppp-chat` package):
+
+1. Create chat script:
+
+    `sim900-init.chat`:
+
+    ```chat
+    "" AT
+    OK AT+CLVL=100
+    OK AT+CMIC=0,0
+    OK AT+ECHO=0,0,0,0
+    OK
+    ```
+
+1. Create bash scipt:
+
+    `sim900-init.sh`:
+
+    ```bash
+    #!/bin/sh
+    
+    socat -d \
+        file:/dev/ttyUSB0,b115200,csize=3,cstopb=0,crtscts=0,clocal=1,cfmakeraw,nonblock,crlf \
+        exec:'/usr/sbin/chat -v -s -f sim900-init.chat',pty
+    ```
+    
+1. Run created script:
+
+    ```bash
+    chmod +x sim900-init.sh
+    ./sim900-init.sh
+    ```
+    
+    Output:
+    
+    ```
+    send (AT^M)
+    expect (OK)
+    
+    OK
+     -- got it
+    
+    send (AT+CLVL=100^M)
+    expect (OK)
+    
+    
+    OK
+     -- got it
+    
+    send (AT+CMIC=0,0^M)
+    expect (OK)
+    
+    
+    OK
+     -- got it
+    
+    send (AT+ECHO=0,0,0,0^M)
+    expect (OK)
+    
+    
+    OK
+     -- got it
+     
+    ```
+
+## Manual pages.
+
+* [chat](https://man.archlinux.org/man/chat.8).
+* [socat](https://man.archlinux.org/man/socat.1).
+
