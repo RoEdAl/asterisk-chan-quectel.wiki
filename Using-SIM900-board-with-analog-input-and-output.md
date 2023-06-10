@@ -5,6 +5,28 @@ The basic idea is just using sound card in order to capture/playback audio from/
 Additional sound card is required with microphone (or line) input and headphone (or line) output.
 Any cheap USB sound card should be fine.
 
+## Pros and cons.
+
+### Pros.
+
+* This is a budget solution.
+
+## Cons.
+
+* In many countries 2G tehnology isn't available anymore. In many other countries 2G tehnology is considered as
+  obsoleted and will be phased out soon.
+
+    > So consider this solution as short-term one.
+
+* Using sound card to playback/capture audio seems redundant.
+
+    GSM chip performs digital ⟷ analog audio conversion and sound card do the same in reverse order.
+    Eventually, digital audio returns to the digital domain, being converted to analog domain and back along the way.
+
+    > That is true of course. But on the other hand even cheap USB sound card cannot degrade voice quality at all.
+    > Remember that we're talking about GSM technology with narrowband (<4kHz) speech-oriented codec.
+    > Sound card captures and plays audio with "fullband" 48kHz/16-bit quality.
+
 ## Hardware.
 
 ### Required hardware.
@@ -18,7 +40,7 @@ Any cheap USB sound card should be fine.
     Sound card must handle 48kHz/16bit recording/playback natively (full duplex).
     Special wiring is required (see below).
     
-    ![Cheap USB Soundcard](img/cheap-usb-soundcard.webp)
+    ![Cheap USB Sound Card](img/cheap-usb-soundcard.webp)
 
 * Optional *USB to TTL* adapter.
 
@@ -37,8 +59,10 @@ This should be 3.5mm TRS Jack plug ⟷ 3.5mm TRS Jack plug **without ring conduc
 
 ![Special 3.5mm TRS Jack cable](img/jack-2-jack.svg)
 
-On the other hand in order to connect soundcard headphone output with GSM board microphone input you can use
+On the other hand in order to connect sound card headphone output with GSM board microphone input you can use
 ordinary 3.5mm TRS male Jack ⟷ 3.5 TRS male Jack cable!
+
+![3.5mm Jack ⟷ 3.5mm Jack cable](img/jack-2-jack-cable.webp)
 
 ## Adjusting volume and gain levels.
 
@@ -56,13 +80,13 @@ Use AT command to adjust headphone volume level and microphone gain level:
 
 It is also a good idea to turn off echo cancellation with `AT+ECHO` command.
 
-Example:
-
 ```
 AT+CLVL=100
 AT+CMIC=0,0
 AT+ECHO=0,0,0,0
 ```
+
+See also: [Sending AT commands via socat and chat](Sending-AT-commands-via-socat-and-chat).
 
 ### Sound card.
 
@@ -75,9 +99,7 @@ Starting point:
 
 ![alsamixer](img/alsamixer.webp)
 
-Example:
-
-```.bash
+```bash
 #!/bin/sh
 
 {
