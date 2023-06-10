@@ -22,7 +22,7 @@ In order to send AT commands via `socat` and `chat` (usually from `ppp-chat` pac
     #!/bin/sh
     
     socat -d \
-        file:/dev/ttyUSB0,b115200,csize=3,cstopb=0,crtscts=0,clocal=1,cfmakeraw,nonblock,crnl \
+        file:/dev/ttyUSB0,lockfile=/var/lock/LCK..ttyUSB0,b115200,csize=3,cstopb=0,crtscts=0,clocal=1,cfmakeraw,nonblock,crnl \
         exec:'/usr/sbin/chat -v -s -f sim900-init.chat',pty
     ```
     
