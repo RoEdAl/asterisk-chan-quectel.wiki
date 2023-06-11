@@ -19,6 +19,7 @@
 * SIM900 AT Commands Manual (v1.11, 2015-01-12).
 * SIM900 Serial Port Application Note (v1.03, 2012-04-26).
 * SIM900 DDET Application Note (v1.02, 2013-12-09).
+* SIM900 AUDIO Application Note (v1.00, 2010-06-25).
 
 ## Resources
 
@@ -35,6 +36,7 @@
 * [*Waveshare* - SIM7600G-H 4G DTU](//www.waveshare.com/wiki/SIM7600G-H_4G_DTU).
 * [*Waveshare* - SIM7600CE-T/CE-CNSE 4G Modules](//www.waveshare.com/wiki/SIM7600CE-T_4G_HAT).
 * [*Waveshare* - SIM7600X 4G DONGLE](//www.waveshare.com/wiki/SIM7600CE-JT1S_4G_Dongle).
+* [Documentation](//cika.com/soporte/Information/GSMmodules/SIM7600x-H/).
 
 ### SimCOM SIM900
 

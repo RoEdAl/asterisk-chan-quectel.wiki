@@ -78,15 +78,16 @@ Use AT command to adjust headphone volume level and microphone gain level:
 * `AT+CLVL` - Loud Speaker Volume Level,
 * `AT+CMIC` - Microphone Gain Level.
 
-It is also a good idea to turn off echo cancellation with `AT+ECHO` command.
+It is also a good idea to turn off echo cancellation by `AT+ECHO` command and set minimum side tone gain level by `AT+SIDET` command.
 
 ```
 AT+CLVL=100
 AT+CMIC=0,0
 AT+ECHO=0,0,0,0
+AT+SIDET=0,0
 ```
 
-See also: [Sending AT commands via socat and chat](Sending-AT-commands-via-socat-and-chat).
+See also: [Sending AT commands via `socat` and `chat`](Sending-AT-commands-via-socat-and-chat).
 
 ### Sound card.
 
@@ -98,6 +99,8 @@ Starting point:
 * turn off microphone monitoring if available.
 
 ![alsamixer](img/alsamixer.webp)
+
+Shell script:
 
 ```bash
 #!/bin/sh

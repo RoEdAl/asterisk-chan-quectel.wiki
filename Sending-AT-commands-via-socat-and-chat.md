@@ -11,6 +11,7 @@ In order to send AT commands via `socat` and `chat` (usually from `ppp-chat` pac
     OK AT+CLVL=100
     OK AT+CMIC=0,0
     OK AT+ECHO=0,0,0,0
+    OK AT+SIDET=0,0
     OK
     ```
 
@@ -41,7 +42,7 @@ In order to send AT commands via `socat` and `chat` (usually from `ppp-chat` pac
     AT
     OK
      -- got it
-
+    
     send (AT+CLVL=100^M)
     expect (OK)
     
@@ -62,7 +63,13 @@ In order to send AT commands via `socat` and `chat` (usually from `ppp-chat` pac
     AT+ECHO=0,0,0,0
     OK
      -- got it
-
+    
+    send (AT+SIDET=0,0^M)
+    expect (OK)
+    
+    AT+SIDET=0,0
+    OK
+     -- got it
     ```
 
 ## Manual pages.
