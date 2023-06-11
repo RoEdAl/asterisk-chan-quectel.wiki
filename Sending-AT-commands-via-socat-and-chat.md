@@ -1,4 +1,4 @@
-# Sending AT commands via socat and chat
+# Sending AT commands via `socat` and `chat`
 
 In order to send AT commands via `socat` and `chat` (usually from `ppp-chat` package):
 
@@ -67,6 +67,6 @@ In order to send AT commands via `socat` and `chat` (usually from `ppp-chat` pac
 
 ## Manual pages.
 
-* [chat](https://man.archlinux.org/man/chat.8).
-* [socat](https://man.archlinux.org/man/socat.1).
+* [chat](http://man.archlinux.org/man/chat.8).
+* [socat](http://man.archlinux.org/man/socat.1).
 

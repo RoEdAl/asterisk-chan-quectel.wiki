@@ -1,5 +1,8 @@
-# Welcome to the `asterisk-chan-quectel` wiki!
+# Welcome to the `chan_quectel` wiki!
 
 * [Configuration examples](Configuration-examples).
 * [Using `chan_quectel` with **SIM900** board with analog input/output](Using-SIM900-board-with-analog-input-and-output).
-* [Sending AT commands via socat and chat](Sending-AT-commands-via-socat-and-chat).
+* [Sending AT commands via `socat` and `chat`](Sending-AT-commands-via-socat-and-chat).
+* [Building `chan_quectel`](Building).
+* [Documentation](Documentation).
+
