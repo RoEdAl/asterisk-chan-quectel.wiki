@@ -42,17 +42,35 @@ Any cheap USB sound card should be fine.
     
     ![Cheap USB Sound Card](img/cheap-usb-soundcard.webp)
 
-* Optional *USB to TTL* adapter.
+* *USB to TTL* adapter (optional).
 
     For SBCs such as *Raspberry Pi* you can use internal serial port but pay attention to used voltage logic.
     Many SIM900 boards have 5V TTL logic and many SBCs (such as *Raspberry Pi*) have 3V3 TTL logic
     so *logic level shifter* may be required!
 
     ![My USB to TTL adapter](img/usb-2-ttl-adapter.webp)
+    
+* *Ground loop noise isolator* for car audio (optional).
+
+    This device is also called:
+    
+    - ground loop noise isolator,
+    - ground loop isolator,
+    - ground loop audio noise filter,
+    - noise filter,
+    - noise suppressor,
+    - buzz noise eliminator,
+    - etc….
+    
+    Even cheap noise isolator may be helpful.
 
 ### Connecting
 
 ![Connecting GSM board](img/gsm-board-connection.svg)
+
+If noise isolator is required put it in-between GSM module and sound card.
+
+![Using ground loop noise isolator](img/ground-loop-noise-isolator.svg)
 
 In order to connect GSM board headphone output with sound card microphone input **you need special cable**.
 This should be 3.5mm TRS Jack plug ⟷ 3.5mm TRS Jack plug **without ring conductor** (only tip and sleeve).
