@@ -47,4 +47,5 @@
 
 * [Using EC20 module with *Asterisk* and *FreePBX* to realize SMS forwarding and VoIP (Chinese)](//sparktour.me/2022/10/08/quectel-ec20-asterisk-freepbx-gsm-gateway/).
 * [Asterisk Chan_Dongle (Blogspot)](//chan-dongle.blogspot.com/).
+* [Installation of RasPBX](//github.com/MatejKovacic/RasPBX-install).
 
