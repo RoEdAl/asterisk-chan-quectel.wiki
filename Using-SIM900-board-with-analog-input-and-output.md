@@ -39,7 +39,7 @@ Any cheap USB sound card should be fine.
 
     Sound card must handle 48kHz/16bit recording/playback natively (full duplex).
     Special wiring is required (see below).
-    
+
     ![Cheap USB Sound Card](img/cheap-usb-soundcard.webp)
 
 * *USB to TTL* adapter (optional).
@@ -49,20 +49,21 @@ Any cheap USB sound card should be fine.
     so *logic level shifter* may be required!
 
     ![My USB to TTL adapter](img/usb-2-ttl-adapter.webp)
-    
+
 * *Ground loop noise isolator* for car audio (optional).
 
     This device is also called:
-    
-    - ground loop noise isolator,
+
     - ground loop isolator,
     - ground loop audio noise filter,
     - noise filter,
     - noise suppressor,
     - buzz noise eliminator,
     - etc….
-    
+
     Even cheap noise isolator may be helpful.
+
+    ![Ground loop noise isolator](img/ground-loop-noise-isolator.webp)
 
 ### Connecting
 
@@ -149,4 +150,3 @@ alsadev=hw:0            ; sound card, default is hw:0
 * [StackOverflow - Sim 900 GPRS shield pinout](https://stackoverflow.com/questions/42549537/sim-900-gprs-shield-pinout),
 * [SeedStudio - GPRS Shield V1.0](https://wiki.seeedstudio.com/GPRS_Shield_v1.0/),
 * [SIM900 documentation](https://simcom.ee/documents/?dir=SIM900).
-
