@@ -16,6 +16,7 @@ See also: [Sending AT commands via `socat` and `chat`](Sending-AT-commands-via-s
 AT+QRXGAIN=16384
 AT+QMIC=16384,1024
 AT+QAUDMOD=3
+AT+QSIDET=0
 ```
 
 | AT Command | Description |
