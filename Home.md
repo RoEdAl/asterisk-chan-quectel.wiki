@@ -5,5 +5,6 @@
 * [Sending AT commands via `socat` and `chat`](Sending-AT-commands-via-socat-and-chat).
 * [Building `chan_quectel`](Building).
 * [Improving audio quality](Improving-audio-quality).
+* [Setting subscriber number](Setting-subscriber-number).
 * [Documentation](Documentation).
 
