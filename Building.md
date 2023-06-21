@@ -39,6 +39,8 @@ or using helper script:
 ./install-openwrt-makefile.cmake
 ```
 
+Instalation folder: `intall/openwrt`. Then follow the instructions from `install/openwrt/README.txt`.
+
 ## Building *Debian* package (*experimental*)
 
 *Debian* package may be created by *CPack* DEB generator:
