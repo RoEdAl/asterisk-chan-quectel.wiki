@@ -21,6 +21,10 @@
 * SIM900 DDET Application Note (v1.02, 2013-12-09).
 * SIM900 AUDIO Application Note (v1.00, 2010-06-25).
 
+### SimCOM A76XX.
+
+* A76XX Series AT Command Manual (v1.06, 2021-11-09).
+
 ## Resources
 
 ### Quectel EC25
@@ -42,6 +46,12 @@
 
 * [SIM900 Documentation](//simcom.ee/documents/?dir=SIM900).
 * [SIM900 Documentation #2](//cika.com/soporte/Information/GSMmodules/SIM900/).
+
+### SimCOM A76XX
+
+* [*Waveshare* - A7670E Cat-1 HAT](//www.waveshare.com/wiki/A7670E_Cat-1_HAT).
+* [A76XX Documentation](//cika.com/soporte/Information/GSMmodules/A76xx/).
+* [A7670X Documentation](//github.com/Xinyuan-LilyGO/T-A7670X).
 
 ## Links
 

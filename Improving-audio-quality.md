@@ -38,8 +38,8 @@ AT+CECM=0
 
 | AT Command | Description |
 |:----------:| ----------- |
-| `AT+COUTGAIN` | Adjust out gain |
-| `AT+CMICGAIN` | Adjust mic gain |
+| `AT+COUTGAIN` | Adjust out gain (0-8) |
+| `AT+CMICGAIN` | Adjust mic gain (0-8) |
 | `AT+CECM` | Adjust echo canceller |
 
 ### Additional AT commands.
@@ -75,4 +75,22 @@ AT+SIDET=0,0
 | `AT+ECHO` | Echo cancellation control |
 
 See also: [Using `chan_quectel` with **SIM900** board with analog input/output](Using-SIM900-board-with-analog-input-and-output).
+
+## SimCOM *A7670X*.
+
+This module has a simplified audio path - no echo cacellation, no noise supression.
+Only output and input gains may be adjusted.
+
+
+```
+AT+COUTGAIN=4
+AT+CMICGAIN=2
+```
+
+### Basic AT commands.
+
+| AT Command | Description |
+|:----------:| ----------- |
+| `AT+COUTGAIN` | Adjust out gain (0-7) |
+| `AT+CMICGAIN` | Adjust mic gain (0-7) |
 
