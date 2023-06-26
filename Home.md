@@ -6,5 +6,5 @@
 * [Building `chan_quectel`](Building).
 * [Improving audio quality](Improving-audio-quality).
 * [Setting subscriber number](Setting-subscriber-number).
+* [SimCOM A7670X limitations](SimCOM-A7670X-limitations).
 * [Documentation](Documentation).
-
