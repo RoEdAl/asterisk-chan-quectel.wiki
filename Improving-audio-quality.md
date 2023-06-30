@@ -25,6 +25,7 @@ AT+QSIDET=0
 | `AT+QMIC` | Set uplink gain |
 | `AT+QAUDMOD` | Set audio mode |
 | `AT+QSIDET` | Set the side tone gain |
+| `AT+QAUDCFG="fns"` | Enable/Disable noise suppression |
 
 ## SimCOM *SIM7600X-H*.
 
