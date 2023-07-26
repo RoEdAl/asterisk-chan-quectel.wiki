@@ -9,6 +9,10 @@
 * EC2x&EG2x&EG9x&EM05 Series QCFG AT Commands Manual (2022-05-30).
 * UC20 AT Commands Manual (2014-09-26).
 
+### Quectel EP06
+
+* EP06&EG06&EM06 AT Commands Manual (v1.0, 2018-08-10).
+
 ### SimCOM SIM76000X-H
 
 * SIM7500 SIM7600 Series AT Command Manual (v3.0, 2021-11-18).
@@ -32,6 +36,10 @@
 * [EC25 - Official downloads](//www.quectel.com/ProductDownload/EC25.html).
 * [EC25 - Documentation from *Sixfab*](//sixfab.com/product/quectel-ec25-mini-pcie-4g-lte-module/).
 * [EC25 - Documentation from *Olimex*](//github.com/OLIMEX/USB-gLINK/tree/master/DOCUMENTS).
+
+### Quectel EP06
+
+* [EP06 - Official downloads](//www.quectel.com/ProductDownload/EP06.html).
 
 ### SimCOM SIM7600X-H
 
