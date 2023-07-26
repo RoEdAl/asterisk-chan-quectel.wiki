@@ -18,6 +18,10 @@
 * SIM7500 SIM7600 Series AT Command Manual (v3.0, 2021-11-18).
 * SIM7100 SIM7500 SIM7600 Series USB AUDIO Application Note (v1.03, 2017-07-13).
 
+### SimCOM SIM800(C)
+
+* SIM800 Series AT Command Manual (v1.10, 2016-10-20).
+
 ### SimCOM SIM900
 
 * SIM900 AT Commands Manual (v1.11, 2015-01-12).
@@ -49,6 +53,12 @@
 * [*Waveshare* - SIM7600CE-T/CE-CNSE 4G Modules](//www.waveshare.com/wiki/SIM7600CE-T_4G_HAT).
 * [*Waveshare* - SIM7600X 4G DONGLE](//www.waveshare.com/wiki/SIM7600CE-JT1S_4G_Dongle).
 * [Documentation](//cika.com/soporte/Information/GSMmodules/SIM7600x-H/).
+
+### SimCOM SIM800C
+
+* [SIM900 Documentation](//simcom.ee/documents/?dir=SIM800).
+* [SIM900 Documentation #2](//simcom.ee/documents/?dir=SIM800C).
+* [SIM900 Documentation #3](//cika.com/soporte/Information/GSMmodules/SIM800/).
 
 ### SimCOM SIM900
 
