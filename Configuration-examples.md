@@ -18,6 +18,15 @@ data=/dev/ttyUSB2
 audio=/dev/ttyUSB1
 ```
 
+## Quectel EP06
+
+```ini
+[quectel2]
+data=/dev/ttyUSB2
+audio=/dev/ttyUSB1
+dsci=on
+```
+
 ## SimCOM SIM7600G-H
 
 This module works on **TTY mode** only
