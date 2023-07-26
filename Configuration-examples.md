@@ -4,7 +4,7 @@
 
 ### UAC (sound card) mode
 
-```
+```ini
 [quectel0]
 data=/dev/ttyUSB2
 uac=on
@@ -12,7 +12,7 @@ uac=on
 
 ### TTY (serial port) mode
 
-```
+```ini
 [quectel1]
 data=/dev/ttyUSB2
 audio=/dev/ttyUSB1
@@ -31,7 +31,7 @@ dsci=on
 
 This module works on **TTY mode** only
 
-```
+```ini
 [simcom0]
 data=/dev/ttyUSB2
 audio=/dev/ttyUSB4
@@ -40,7 +40,7 @@ slin16=on
 
 ## SimCOM SIM900
 
-```
+```ini
 [simcom1]
 data=/dev/ttyUSB0
 uac=ext
